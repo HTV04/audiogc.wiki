@@ -23,6 +23,8 @@ File modes used by an `audiogc::player` reading from a file.
   * Store file into memory (recommended for sound effects).
 
 ## `class audiogc::player`
+Handles playback of an audio file or data.
+
 ### Constructors
 * `audiogc::player(type audio_type, const std::string &file_name, mode file_mode = mode::stream)`
   * New player from a file name.
